@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌐 Colaboración de Refugios Cochabamba</title>
+    <link rel="stylesheet" href="./assets/style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="web3-header">
+        <button id="connect-metamask" class="connect-button">
+            <i class="fas fa-wallet"></i> Conectar Gestión
+        </button>
+    </header>
+
+    <div class="hero-section">
+        <h2 id="titulo-logo">Colaboración de Refugios Cochabamba</h2>
+        <p id="metamask-status">¡Bienvenidos! Haga clic en 'Conectar Gestión' para acceder a herramientas de administración.</p>
+    </div>
+
+    <div class="section calendar-section">
+        <h2>📅 Calendario de Eventos: Mayo de 2026</h2>
+        <div class="calendar-container">
+            <div id="calendar-grid" class="calendar-grid">
+                <div class="day-name">Dom</div>
+                <div class="day-name">Lun</div>
+                <div class="day-name">Mar</div>
+                <div class="day-name">Mié</div>
+                <div class="day-name">Jue</div>
+                <div class="day-name">Vie</div>
+                <div class="day-name">Sáb</div>
+
+                <div class="day-cell empty-day"></div>
+                <div class="day-cell empty-day"></div>
+                <div class="day-cell empty-day"></div>
+                <div class="day-cell empty-day"></div>
+                <div class="day-cell empty-day"></div>
+                
+                <div class="day-cell has-event friday">
+                    <span class="day-number">1</span>
+                    <span class="event-tag sale-tag">Venta Productos (R3)</span>
+                </div>
+                <div class="day-cell has-event saturday">
+                    <span class="day-number">2</span>
+                    <span class="event-tag adoption-tag">Feria Adopción (R5)</span>
+                </div>
+
+                <div class="day-cell has-event sunday">
+                    <span class="day-number">3</span>
+                    <span class="event-tag vet-tag">Veterinaria (R2)</span>
+                </div>
+                <div class="day-cell">4</div>
+                <div class="day-cell">5</div>
+                <div class="day-cell">6</div>
+                <div class="day-cell">7</div>
+                <div class="day-cell">8</div>
+                <div class="day-cell has-event saturday">
+                    <span class="day-number">9</span>
+                    <span class="event-tag sale-tag">Venta Productos (R1)</span>
+                </div>
+
+                <div class="day-cell has-event sunday">
+                    <span class="day-number">10</span>
+                    <span class="event-tag adoption-tag">Feria Adopción (R3)</span>
+                </div>
+                <div class="day-cell">11</div>
+                <div class="day-cell has-event">
+                    <span class="day-number">12</span>
+                    <span class="event-tag vet-tag">Veterinaria (R4)</span>
+                </div>
+                <div class="day-cell">13</div>
+                <div class="day-cell">14</div>
+                <div class="day-cell">15</div>
+                <div class="day-cell has-event saturday">
+                    <span class="day-number">16</span>
+                    <span class="event-tag sale-tag">Venta Productos (R4)</span>
+                </div>
+                
+                <div class="day-cell">17</div>
+                <div class="day-cell">18</div>
+                <div class="day-cell">19</div>
+                <div class="day-cell">20</div>
+                <div class="day-cell">21</div>
+                <div class="day-cell has-event">
+                    <span class="day-number">22</span>
+                    <span class="event-tag vet-tag">Veterinaria (R5)</span>
+                </div>
+                <div class="day-cell has-event saturday">
+                    <span class="day-number">23</span>
+                    <span class="event-tag sale-tag">Venta Productos (R2)</span>
+                </div>
+                
+                <div class="day-cell">24</div>
+                <div class="day-cell has-event">
+                    <span class="day-number">25</span>
+                    <span class="event-tag sale-tag">Venta Productos (R5)</span>
+                </div>
+                <div class="day-cell">26</div>
+                <div class="day-cell">27</div>
+                <div class="day-cell">28</div>
+                <div class="day-cell">29</div>
+                <div class="day-cell has-event saturday">
+                    <span class="day-number">30</span>
+                    <span class="event-tag adoption-tag">Feria Adopción (R1)</span>
+                </div>
+                <div class="day-cell">31</div> </div>
+        </div>
+    </div>
+    
+    <button id="donation-button" onclick="iniciarDonacion()">
+        💖 Donar Ahora (Abrir Metamask)
+    </button>
+    
+    <div class="section">
+        <h2>🐕 Librería de Perritos en Adopción</h2>
+        <div id="adopcion-galeria" class="gallery-grid">
+            <div class="dog-card">
+                <img src="./assets/perritos/perrito1.jpg" alt="Max" class="dog-image">
+                <p>Nombre: Max (Refugio 1)</p>
+            </div>
+            <div class="dog-card">
+                <img src="./assets/perritos/perrito2.jpg" alt="Luna" class="dog-image">
+                <p>Nombre: Luna (Refugio 3)</p>
+            </div>
+            <div class="dog-card">
+                <img src="./assets/perritos/perrito3.jpg" alt="Toby" class="dog-image">
+                <p>Nombre: Toby (Refugio 5)</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="directors-dashboard" class="dashboard-container" style="display: none;">
+        
+        <div class="section">
+            <h2>🏆 Rellenar Ranking de Aciertos (Gestión)</h2>
+            <p>Registre el desempeño semanal de las campañas y ventas.</p>
+            <form id="ranking-form">
+                <label for="refugio-id">ID Refugio:</label>
+                <input type="text" id="refugio-id" placeholder="Ej: R1" required><br><br>
+                <label for="aciertos">Aciertos Campaña (0-10):</label>
+                <input type="number" id="aciertos" min="0" max="10" required><br><br>
+                <label for="monto-recaudado">Monto Recaudado (Bs.):</label>
+                <input type="number" id="monto-recaudado" required><br><br>
+                <button type="submit" class="submit-button">Enviar Registro</button>
+                <p id="ranking-message" style="margin-top:10px;"></p>
+            </form>
+        </div>
+
+        <div class="section calendar-section">
+            <h2>🗓️ Calendario de Asignación de Tareas: Junio de 2026</h2>
+            <div class="calendar-container">
+                <div id="task-calendar-grid" class="calendar-grid">
+                    <div class="day-name task-header">Dom</div>
+                    <div class="day-name task-header">Lun</div>
+                    <div class="day-name task-header">Mar</div>
+                    <div class="day-name task-header">Mié</div>
+                    <div class="day-name task-header">Jue</div>
+                    <div class="day-name task-header">Vie</div>
+                    <div class="day-name task-header">Sáb</div>
+
+                    <div class="day-cell empty-day"></div> 
+                    
+                    <div class="day-cell has-task">
+                        <span class="day-number">1</span>
+                        <span class="task-tag r1-tag">R1: Limpieza General</span>
+                    </div>
+                    <div class="day-cell has-task">
+                        <span class="day-number">2</span>
+                        <span class="task-tag r2-tag">R2: Inventario</span>
+                    </div>
+                    <div class="day-cell has-task">
+                        <span class="day-number">3</span>
+                        <span class="task-tag r3-tag">R3: Revisión Fichas</span>
+                    </div>
+                    <div class="day-cell has-task">
+                        <span class="day-number">4</span>
+                        <span class="task-tag r4-tag">R4: Contacto VET</span>
+                    </div>
+                    <div class="day-cell has-task">
+                        <span class="day-number">5</span>
+                        <span class="task-tag r5-tag">R5: Socialización</span>
+                    </div>
+                    <div class="day-cell">6</div>
+
+                    <div class="day-cell has-task sunday">
+                        <span class="day-number">7</span>
+                        <span class="task-tag r1-tag">R1: Reporte Semanal</span>
+                    </div>
+                    <div class="day-cell">8</div>
+                    <div class="day-cell">9</div>
+                    <div class="day-cell">10</div>
+                    <div class="day-cell">11</div>
+                    <div class="day-cell">12</div>
+                    <div class="day-cell">13</div>
+
+                    <div class="day-cell">14</div>
+                    <div class="day-cell">15</div>
+                    <div class="day-cell">16</div>
+                    <div class="day-cell">17</div>
+                    <div class="day-cell">18</div>
+                    <div class="day-cell">19</div>
+                    <div class="day-cell">20</div>
+
+                    <div class="day-cell">21</div>
+                    <div class="day-cell">22</div>
+                    <div class="day-cell">23</div>
+                    <div class="day-cell">24</div>
+                    <div class="day-cell">25</div>
+                    <div class="day-cell">26</div>
+                    <div class="day-cell">27</div>
+                    
+                    <div class="day-cell">28</div>
+                    <div class="day-cell">29</div>
+                    <div class="day-cell">30</div> <div class="day-cell empty-day"></div>
+                    <div class="day-cell empty-day"></div>
+                    <div class="day-cell empty-day"></div>
+                    <div class="day-cell empty-day"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./assets/web3-app.js"></script> 
+</body>
+</html>

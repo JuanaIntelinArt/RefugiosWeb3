@@ -1,0 +1,347 @@
+/* --- BODY Y FONDO DE PANTALLA (PANTALLA INICIAL) --- */
+body {
+    /* Fondo con la imagen de perros_poker.png */
+    background-image: url('./perros_poker.png'); 
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+    /* Filtro oscuro para mejorar la legibilidad del texto crema */
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: darken;
+
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* --- ESTILO DE FONDO PARA EL DASHBOARD DESPUÉS DEL LOGIN --- */
+.dashboard-background {
+    /* Mantiene la imagen */
+    background-image: url('./perros_poker.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+    /* Elimina el filtro oscuro y usa fondo claro de respaldo */
+    background-color: #f4f4f9; 
+    background-blend-mode: normal; 
+}
+
+/* --- ESTILOS DE LOGIN/HEADER WEB3 --- */
+.web3-header {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+    background: none;
+}
+.connect-button {
+    background-color: rgba(255, 150, 0, 0.8); /* Naranja de MetaMask semi-transparente */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+.connect-button:hover {
+    background-color: rgb(255, 150, 0);
+}
+
+/* --- ESTILOS DE TÍTULO Y LOGO (PÚBLICO) --- */
+.hero-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+#titulo-logo {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    font-size: 75px; 
+    color: #FDF9E0; /* Color crema */
+    margin: 0;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+    line-height: 1.2;
+}
+#metamask-status {
+    color: #FDF9E0;
+    font-size: 1.2em;
+    margin-top: 15px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* --- CONTENEDORES DE INFORMACIÓN Y DASHBOARD --- */
+.dashboard-container {
+    width: 90%;
+    max-width: 1000px;
+}
+.section {
+    background-color: transparent; 
+    padding: 0; 
+    margin-bottom: 20px;
+    width: 100%;
+}
+.section h2 {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px 30px 15px;
+    border-radius: 10px 10px 0 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: #4CAF50;
+    border-bottom: 2px solid #ddd;
+    margin-top: 0;
+}
+.section:not(.calendar-section) {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* --- BOTÓN DE DONACIONES --- */
+#donation-button {
+    background-color: #ff007f; 
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 15px 30px;
+    margin: 30px auto; 
+    width: 90%;
+    max-width: 400px;
+    display: block;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* --- GALERÍA DE ADOPCIONES --- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 10px 0;
+}
+.dog-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.dog-card p {
+    font-weight: bold;
+    padding: 5px;
+    margin: 0;
+    background-color: #eafaea;
+}
+.dog-image {
+    width: 100%;
+    height: 180px; 
+    object-fit: cover; 
+    display: block;
+}
+
+/* --- ESTILOS PARA AMBOS CALENDARIOS (GRANDE y CENTRADO) --- */
+
+.calendar-container {
+    width: 100%;
+    max-width: 500px; /* Limita el ancho a la mitad */
+    margin: 0 auto; /* Centra el calendario */
+    
+    background-color: #fcfcfc; /* Fondo blanco */
+    border-radius: 0 0 10px 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    padding-bottom: 5px; 
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); /* 7 COLUMNAS CORREGIDAS */
+    border-radius: 0; 
+    overflow: hidden; 
+    background-color: transparent; 
+}
+.day-name {
+    background-color: #4CAF50; 
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 5px;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid #388e3c;
+}
+/* Estilo del encabezado del Calendario de Tareas (Privado) */
+.day-name.task-header {
+    background-color: #3f51b5; 
+    border-bottom: 1px solid #303f9f;
+}
+
+/* Celdas de los días: Proporción y Prolijidad */
+.day-cell {
+    border: 1px solid #eee; 
+    padding: 5px;
+    
+    aspect-ratio: 4 / 3; /* Proporción 4:3 para celdas uniformes */
+    min-height: auto; 
+    
+    position: relative;
+    font-size: 1.2em;
+    color: #333;
+    transition: background-color 0.2s;
+}
+.day-cell:hover:not(.empty-day) {
+    background-color: #f0f0f0; 
+    cursor: pointer;
+}
+.day-cell.has-event {
+    background-color: #e6ffe6; 
+}
+.day-cell.has-task {
+    background-color: #e3f2fd; 
+}
+.day-cell.has-event:hover {
+    background-color: #d1ffbf; 
+}
+.day-number {
+    font-weight: bold;
+    font-size: 1.0em; 
+    display: block;
+    margin-bottom: 2px; 
+    color: #333;
+}
+.empty-day {
+    background-color: #f7f7f7;
+    border: 1px solid #f0f0f0;
+}
+
+/* Estilos de las etiquetas de eventos (Público y Privado) - OPTIMIZADO */
+.event-tag, .task-tag {
+    display: block;
+    font-size: 0.6em; /* Reducido */
+    line-height: 1.1; /* Interlineado compacto */
+    color: white;
+    padding: 2px 3px; 
+    border-radius: 3px;
+    margin-top: 2px;
+    
+    white-space: normal; /* Permite que el texto se apile/envuelva */
+    
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.sale-tag { background-color: #007bff; } 
+.adoption-tag { background-color: #ff5722; } 
+.vet-tag { background-color: #8bc34a; }
+
+/* Estilos de las etiquetas de tareas (Privado) */
+.task-tag {
+    background-color: #3f51b5; 
+}
+.r1-tag { background-color: #f44336; } 
+.r2-tag { background-color: #ff9800; } 
+.r3-tag { background-color: #4caf50; } 
+.r4-tag { background-color: #2196f3; } 
+.r5-tag { background-color: #9c27b0; } 
+
+/* --- ESTILOS DE RANKING (PRIVADO) --- */
+.section:has(#ranking-form) {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+}
+#ranking-form label {
+    display: inline-block;
+    width: 200px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+#ranking-form input[type="text"], 
+#ranking-form input[type="number"] {
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+}
+.submit-button {
+    background-color: #ff007f;
+    padding: 10px 20px;
+    font-size: 1.1em;
+}
+
+
+/* ---------------------------------------------------------------------- */
+/* --- MEDIA QUERIES (ADAPTABILIDAD A CELULARES - RESPONSIVE DESIGN) --- */
+/* ---------------------------------------------------------------------- */
+@media screen and (max-width: 768px) {
+    
+    /* Adaptar Título (Logo) */
+    #titulo-logo {
+        font-size: 45px; 
+        line-height: 1.1;
+    }
+    .hero-section {
+        margin-bottom: 20px;
+    }
+
+    /* Adaptar Galería (3 a 2 Columnas) */
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 15px;
+    }
+    .dog-image {
+        height: 120px;
+    }
+    
+    /* Adaptar Calendarios: Ocupa todo el ancho en móvil */
+    .calendar-container {
+        max-width: 100%; 
+        border-radius: 0; 
+        box-shadow: none;
+        padding-bottom: 0;
+    }
+    .section h2 {
+        border-radius: 0;
+        box-shadow: none;
+    }
+    .calendar-grid {
+        font-size: 0.7em; 
+    }
+    .day-name {
+        padding: 6px 2px;
+    }
+    .day-cell {
+        padding: 2px;
+    }
+    .day-number {
+        font-size: 0.9em;
+        margin-bottom: 1px;
+    }
+    .event-tag, .task-tag {
+        font-size: 0.5em; /* Aún más reducido en móvil */
+        padding: 1px 2px;
+        line-height: 1;
+    }
+    
+    /* Adaptar Formulario de Ranking */
+    #ranking-form label, #ranking-form input[type="text"], 
+    #ranking-form input[type="number"] {
+        width: 100%;
+        display: block; 
+    }
+    #ranking-form label {
+        width: auto;
+    }
+
+    /* Botón de Donación */
+    #donation-button {
+        font-size: 1.2em;
+        padding: 12px 20px;
+    }
+}
